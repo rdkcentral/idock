@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: rbus-go
-Upstream-Contact: Weston Schmidt <weston_scmidt@alumni.purdue.edu>
+Upstream-Contact: Weston Schmidt <weston_schmidt@d73.dev>
 Source: https://github.com/xmidt-org/rbus-go
 
 Files: CODE_OF_CONDUCT.md
@@ -31,6 +31,3 @@ Files: README.md
 Copyright: SPDX-FileCopyrightText: 2023 Comcast Cable Communications Management, LLC
 License: Apache-2.0
 
-Files: .whitesource
-Copyright: SPDX-FileCopyrightText: 2023 Comcast Cable Communications Management, LLC
-License: Apache-2.0
