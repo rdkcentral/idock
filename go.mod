@@ -1,4 +1,4 @@
-module github.com/xmidt-org/idock
+module github.com/rdkcentral/idock
 
 go 1.21.3
 
