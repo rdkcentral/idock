@@ -1,7 +1,7 @@
 version = 1
-SPDX-PackageName = "rbus-go"
+SPDX-PackageName = "idock"
 SPDX-PackageSupplier = "Weston Schmidt <weston_schmidt@d73.dev>"
-SPDX-PackageDownloadLocation = "https://github.com/xmidt-org/rbus-go"
+SPDX-PackageDownloadLocation = "https://github.com/rdkcentral/idock"
 
 [[annotations]]
 path = "CODE_OF_CONDUCT.md"
